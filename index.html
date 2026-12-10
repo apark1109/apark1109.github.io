@@ -40,7 +40,7 @@ p{margin:0 0 14px}
 .quote{font-size:clamp(24px,3.4vw,38px);font-weight:600;letter-spacing:-.02em;line-height:1.2;text-align:center;max-width:22em;margin:0 auto}
 .quote small{display:block;font-size:15px;color:var(--soft);font-weight:500;letter-spacing:0;margin-top:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:44px}
-.tile{background:var(--card);border-radius:22px;padding:30px 28px;color:var(--ink);display:flex;flex-direction:column;gap:8px;transition:transform .3s ease,box-shadow .3s ease}
+.tile{background:var(--alt);border-radius:22px;padding:30px 28px;color:var(--ink);display:flex;flex-direction:column;gap:8px;transition:transform .3s ease,box-shadow .3s ease}
 .tile:hover{text-decoration:none;transform:scale(1.015);box-shadow:0 10px 30px rgba(0,0,0,.08)}
 .tile .n{color:var(--blue);font-weight:600;font-size:14px}
 .tile b{font-size:24px;letter-spacing:-.02em;line-height:1.15}
@@ -68,6 +68,26 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:780px){.two{grid-template-columns:minmax(0,1fr)}.card{position:static}}
 @media(max-width:600px){thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}
+
+.c1{--c:#ff6b6b;--c2:#ffa36b}.c2{--c:#ff9f0a;--c2:#ffd60a}.c3{--c:#30d158;--c2:#5ef0c8}.c4{--c:#0a84ff;--c2:#64d2ff}.c5{--c:#bf5af2;--c2:#ff7ae0}.c6{--c:#ff375f;--c2:#bf5af2}.c7{--c:#5e5ce6;--c2:#64d2ff}
+.ic{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--c),var(--c2));box-shadow:0 8px 20px color-mix(in srgb,var(--c) 35%,transparent);margin-bottom:10px}
+.ic svg{width:28px;height:28px}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:10px}.head .ic{margin:0;width:46px;height:46px;border-radius:14px}.head .ic svg{width:24px;height:24px}.head .eyebrow{margin:0;color:var(--c)}
+.tile{position:relative;overflow:hidden}
+.tile::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;right:-50px;bottom:-60px;background:radial-gradient(circle,color-mix(in srgb,var(--c) 22%,transparent),transparent 70%)}
+.tile .n{color:var(--c)}
+.hero{position:relative;overflow:hidden}
+.hero .w{position:relative;z-index:1}
+.blobs{position:absolute;inset:0;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.85}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(255,255,255,0) 35%),linear-gradient(135deg,var(--c),var(--c2));box-shadow:inset -6px -8px 16px rgba(0,0,0,.08),0 14px 30px color-mix(in srgb,var(--c) 30%,transparent);animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.glow{position:absolute;width:62vw;height:62vw;max-width:760px;max-height:760px;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:50%;background:conic-gradient(from 120deg,#ff6b6b33,#ff9f0a33,#30d15833,#0a84ff33,#bf5af233,#ff6b6b33);filter:blur(60px)}
+.grad{background:linear-gradient(90deg,#ff375f,#bf5af2,#0a84ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats div b{background:linear-gradient(135deg,var(--c),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.qmark{font-size:120px;line-height:.6;display:block;text-align:center;font-weight:800;margin-bottom:10px}
+@media(max-width:600px){.bub.hide-s{display:none}}
+@media(prefers-reduced-motion:reduce){.bub{animation:none}}
 </style>
 </head>
 <body>
@@ -77,15 +97,15 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <a href="#environments">Environments</a><a href="#culture">Culture</a><a href="#strategy">Strategy</a><a href="#structure">Structure</a><a href="#leadership">Leadership</a><a href="#ai">GenAI</a>
 </div></nav>
 
-<section class="hero"><div class="w">
+<section class="hero"><div class="blobs" aria-hidden="true"><div class="glow"></div><div class="bub c1" style="width:64px;height:64px;left:8%;top:14%;animation-delay:-0s"></div><div class="bub c2" style="width:38px;height:38px;left:18%;top:68%;animation-delay:-1.2s"></div><div class="bub c4" style="width:90px;height:90px;left:80%;top:12%;animation-delay:-0.6s"></div><div class="bub c5" style="width:46px;height:46px;left:86%;top:62%;animation-delay:-2s"></div><div class="bub c3 hide-s" style="width:28px;height:28px;left:70%;top:82%;animation-delay:-1.6s"></div><div class="bub c6 hide-s" style="width:22px;height:22px;left:28%;top:40%;animation-delay:-2.6s"></div><div class="bub c7 hide-s" style="width:34px;height:34px;left:62%;top:30%;animation-delay:-3.1s"></div></div><div class="w">
 <p class="eyebrow">MGMT 128 · International Management</p>
-<h1>Managing across<br>borders.</h1>
+<h1>Managing across<br><span class="grad">borders.</span></h1>
 <p class="sub">A learning portfolio by AJ Park, UC Irvine Paul Merage School of Business. Ten weeks, one company, and five lessons in global management.</p>
 <div class="cta"><a class="btn" href="#outcomes">Explore the work</a><a class="link" href="#about">About me ›</a></div>
 </div></section>
 
 <section class="alt"><div class="w">
-<p class="quote">"We don't outsource values. Not even when we outsource operations."<small>Camila Uchoa, Zintari case. The principle I kept coming back to all quarter.</small></p>
+<p class="quote"><span class="qmark grad">“</span>"We don't outsource values. Not even when we outsource operations."<small>Camila Uchoa, Zintari case. The principle I kept coming back to all quarter.</small></p>
 </div></section>
 
 <section id="outcomes"><div class="w">
@@ -93,17 +113,17 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <h2>Five outcomes.<br>One journey through Zintari.</h2>
 <p class="sub">Zintari is a wearable-health company expanding from Singapore into Southeast Asia. Every assignment this quarter was a real decision it faced.</p>
 <div class="grid">
-<a class="tile" href="#environments"><span class="n">01</span><b>Global environments</b><span>Reading political, economic and legal risk.</span></a>
-<a class="tile" href="#culture"><span class="n">02</span><b>Cross-cultural complexity</b><span>Communication, face and trust.</span></a>
-<a class="tile" href="#strategy"><span class="n">03</span><b>International strategy</b><span>Global integration vs. local responsiveness.</span></a>
-<a class="tile" href="#structure"><span class="n">04</span><b>Organizational design</b><span>Structure, control and governance.</span></a>
-<a class="tile" href="#leadership"><span class="n">05</span><b>Global leadership</b><span>Talent, teams and inclusion.</span></a>
-<a class="tile" href="#ai"><span class="n">+</span><b>Generative AI</b><span>How I used it, and what I learned.</span></a>
+<a class="tile c1" href="#environments"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></div><span class="n">01</span><b>Global environments</b><span>Reading political, economic and legal risk.</span></a>
+<a class="tile c2" href="#culture"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg></div><span class="n">02</span><b>Cross-cultural complexity</b><span>Communication, face and trust.</span></a>
+<a class="tile c3" href="#strategy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div><span class="n">03</span><b>International strategy</b><span>Global integration vs. local responsiveness.</span></a>
+<a class="tile c4" href="#structure"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1.5"/><rect x="3" y="16" width="6" height="5" rx="1.5"/><rect x="15" y="16" width="6" height="5" rx="1.5"/><path d="M12 8v4M6 16v-4h12v4"/></svg></div><span class="n">04</span><b>Organizational design</b><span>Structure, control and governance.</span></a>
+<a class="tile c5" href="#leadership"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.6.2 4 1.8 4.5 4.5"/></svg></div><span class="n">05</span><b>Global leadership</b><span>Talent, teams and inclusion.</span></a>
+<a class="tile c6" href="#ai"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><span class="n">+</span><b>Generative AI</b><span>How I used it, and what I learned.</span></a>
 </div>
 </div></section>
 
 <section class="alt" id="about"><div class="w">
-<p class="eyebrow">About me</p>
+<div class="head c7"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.4 4.2-6.5 8-6.5s7 2.1 8 6.5"/></svg></div><p class="eyebrow">About me</p></div>
 <h2>Operations by day.<br>Business student by night.</h2>
 <div class="two"><div>
 <p>I'm a Business Administration student at UC Irvine with an emphasis in Operations and Decision Technologies, graduating in June 2028. I grew up in Korea, moved to the U.S. at 13, and I'm fluent in English and Korean.</p>
@@ -116,11 +136,11 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <li>Course team<em>Team Pulse</em></li>
 </ul><p class="note">ajp2@uci.edu<br>linkedin.com/in/andrew-jinhyun-park</p></div>
 </div>
-<div class="stats"><div><b>20+</b><span>Zintari assignments</span></div><div><b>5</b><span>learning outcomes</span></div><div><b>2</b><span>countries I call home</span></div><div><b>1</b><span>live internship to test it on</span></div></div>
+<div class="stats"><div class="c1"><b>20+</b><span>Zintari assignments</span></div><div class="c3"><b>5</b><span>learning outcomes</span></div><div class="c4"><b>2</b><span>countries I call home</span></div><div class="c5"><b>1</b><span>live internship to test it on</span></div></div>
 </div></section>
 
 <section id="environments"><div class="w">
-<p class="eyebrow">Outcome 01</p>
+<div class="head c1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></div><p class="eyebrow">Outcome 01</p></div>
 <h2>Analyzing global<br>business environments.</h2>
 <p class="sub">Identifying the political, economic and legal opportunities and challenges that shape multinational success.</p>
 <div class="two"><div>
@@ -141,7 +161,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></div></section>
 
 <section class="alt" id="culture"><div class="w">
-<p class="eyebrow">Outcome 02</p>
+<div class="head c2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg></div><p class="eyebrow">Outcome 02</p></div>
 <h2>Navigating cross-cultural<br>complexity.</h2>
 <p class="sub">Applying cultural frameworks to improve communication, negotiation and relationships in multinational settings.</p>
 <div class="two"><div>
@@ -165,7 +185,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></div></section>
 
 <section id="strategy"><div class="w">
-<p class="eyebrow">Outcome 03</p>
+<div class="head c3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div><p class="eyebrow">Outcome 03</p></div>
 <h2>Formulating<br>international strategy.</h2>
 <p class="sub">Balancing global integration with local responsiveness to build lasting competitive advantage.</p>
 <div class="two"><div>
@@ -189,7 +209,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></div></section>
 
 <section class="alt" id="structure"><div class="w">
-<p class="eyebrow">Outcome 04</p>
+<div class="head c4"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1.5"/><rect x="3" y="16" width="6" height="5" rx="1.5"/><rect x="15" y="16" width="6" height="5" rx="1.5"/><path d="M12 8v4M6 16v-4h12v4"/></svg></div><p class="eyebrow">Outcome 04</p></div>
 <h2>Designing multinational<br>organizations.</h2>
 <p class="sub">Building structures that support decision-making, control and governance across borders.</p>
 <div class="two"><div>
@@ -211,7 +231,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></div></section>
 
 <section id="leadership"><div class="w">
-<p class="eyebrow">Outcome 05</p>
+<div class="head c5"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.6.2 4 1.8 4.5 4.5"/></svg></div><p class="eyebrow">Outcome 05</p></div>
 <h2>Developing<br>global leadership.</h2>
 <p class="sub">Leading diverse teams, managing talent and building inclusive cultures across borders.</p>
 <div class="two"><div>
@@ -235,7 +255,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></div></section>
 
 <section class="alt" id="ai"><div class="w">
-<p class="eyebrow">Generative AI</p>
+<div class="head c6"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><p class="eyebrow">Generative AI</p></div>
 <h2>A tool, not<br>an author.</h2>
 <p class="sub">How I used generative AI this quarter, where it fell short, and what I'd tell future students.</p>
 <div class="two"><div>
